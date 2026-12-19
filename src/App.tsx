@@ -11,6 +11,7 @@ import { Icon, LogoRune, RuneGlyph, type IconName } from './components/Icon'
 import { Reveal } from './components/Reveal'
 import { ShowcaseGallery } from './components/Showcase'
 import { SpringCard } from './components/SpringCard'
+import { media } from './lib/assets'
 import { useCopy } from './lib/clipboard'
 import { springPath } from './lib/springCurve'
 
@@ -352,7 +353,7 @@ function Hero() {
             </div>
             <div className="hero-shot-img">
               <img
-                src="/media/opencode-session.webp"
+                src={media('opencode-session.webp')}
                 alt="由 Rune 绘制的 OpenCode 桌面端会话界面：左侧为项目会话列表，右侧为带代码的对话"
                 width={1600}
                 height={1025}
@@ -406,7 +407,7 @@ function Hero() {
 
           <div className="float-orb" aria-hidden="true">
             <div className="float-orb-img">
-              <img src="/media/orb.webp" alt="" width={900} height={586} loading="lazy" />
+              <img src={media('orb.webp')} alt="" width={900} height={586} loading="lazy" />
             </div>
             <div className="float-orb-meta">
               <strong>rune-fx</strong>
@@ -487,7 +488,7 @@ function Capabilities() {
               </div>
               <div className="render-media">
                 <img
-                  src="/media/fx-glow.webp"
+                  src={media('fx-glow.webp')}
                   alt="Rune 的 GPU 辉光特效：按钮、卡片边框与文字的光晕"
                   loading="lazy"
                   width={1280}
@@ -739,21 +740,21 @@ const MATERIALS = [
     title: '液态金属',
     tag: 'Metal · rune-fx',
     copy: '实时反射与流动的铬面，把金属的冷与重画出来。',
-    image: '/media/fx-liquid-metal.webp',
+    image: media('fx-liquid-metal.webp'),
     alt: '液态金属着色器效果：黑色背景上一团高反射的铬面',
   },
   {
     title: '长虹玻璃',
     tag: 'Glass · rune-fx',
     copy: '细密棱纹把背后的内容折射、切碎，再晕开。',
-    image: '/media/fx-fluted-glass.webp',
+    image: media('fx-fluted-glass.webp'),
     alt: '长虹玻璃着色器效果：棱纹玻璃折射出橙色、紫色与青色的色块',
   },
   {
     title: '实时灯光',
     tag: 'Light · rune-light',
     copy: '卡片、波形与按钮响应光源，边缘高光会呼吸。',
-    image: '/media/light-emissive.webp',
+    image: media('light-emissive.webp'),
     alt: 'rune-light 实时灯光示例：录音面板上的卡片、红色录音按钮与青色进度条被光晕照亮',
   },
 ]
@@ -805,8 +806,8 @@ function VideoBand() {
         <video
           ref={videoRef}
           className="demo-video"
-          src="/media/rune-demo.mp4"
-          poster="/media/video-poster.webp"
+          src={media('rune-demo.mp4')}
+          poster={media('video-poster.webp')}
           controls={playing}
           playsInline
           preload="none"
@@ -918,7 +919,7 @@ function Showcase() {
                 <span className="shot-chrome-tag">由 Rune 绘制</span>
               </div>
               <img
-                src="/media/opencode-session.webp"
+                src={media('opencode-session.webp')}
                 alt="OpenCode 桌面端会话界面，由 Rune 渲染：侧栏是会话列表，主区域是带工具调用与代码的对话"
                 loading="lazy"
                 width={1600}

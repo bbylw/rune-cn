@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
+import { media } from '../lib/assets'
 import { Icon } from './Icon'
 
 type Category = '全部' | '应用' | '组件' | '特效'
@@ -26,8 +27,8 @@ const ITEMS: ShowcaseItem[] = [
     title: '设置窗口',
     subtitle: '主题、强调色、动效速度与系统标题栏',
     tag: '应用',
-    image: '/media/settings-dark.webp',
-    imageLight: '/media/settings-light.webp',
+    image: media('settings-dark.webp'),
+    imageLight: media('settings-light.webp'),
     description:
       '同一个设置界面，在深色与浅色之间跟随系统切换。开关、滑块、分段控件与标题栏全部由 Rune 原生绘制。',
   },
@@ -36,7 +37,7 @@ const ITEMS: ShowcaseItem[] = [
     title: '拆分差异视图',
     subtitle: 'rune-kit · 语法高亮、逐行对比与并排查看',
     tag: '组件',
-    image: '/media/kit-diff.webp',
+    image: media('kit-diff.webp'),
     wide: true,
     description: 'OpenCode 主题下的 Split Diff 组件，展示增删行、折叠区块与多语言代码高亮。',
   },
@@ -45,7 +46,7 @@ const ITEMS: ShowcaseItem[] = [
     title: 'Markdown 与代码块',
     subtitle: 'rune-kit · 多语言高亮、表格、列表与长文排版',
     tag: '组件',
-    image: '/media/kit-markdown.webp',
+    image: media('kit-markdown.webp'),
     tall: true,
     position: 'top',
     description: '原生 Markdown 渲染，内置 80 种语言的语法高亮，不依赖 WebView。',
@@ -55,7 +56,7 @@ const ITEMS: ShowcaseItem[] = [
     title: '塑料与折射',
     subtitle: 'rune-fx · 用着色器模拟键帽材质',
     tag: '特效',
-    image: '/media/fx-plastic.webp',
+    image: media('fx-plastic.webp'),
     description: '亮面、哑光与液态金属键帽，全部由 GPU 着色器实时计算。',
   },
   {
@@ -63,7 +64,7 @@ const ITEMS: ShowcaseItem[] = [
     title: 'OpenCode 首页',
     subtitle: '会话列表、搜索与新建会话，长列表也保持跟手',
     tag: '应用',
-    image: '/media/opencode-home.webp',
+    image: media('opencode-home.webp'),
     wide: true,
     description: 'OpenCode 桌面端由 Rune 重建。这是首页的会话列表与搜索。',
   },
@@ -72,7 +73,7 @@ const ITEMS: ShowcaseItem[] = [
     title: '辉光与霓虹',
     subtitle: 'rune-fx · 按钮、边框与文字的光晕',
     tag: '特效',
-    image: '/media/fx-glow.webp',
+    image: media('fx-glow.webp'),
     description: '多层高斯辉光在 GPU 中合成，支持呼吸与流动效果。',
   },
   {
@@ -80,7 +81,7 @@ const ITEMS: ShowcaseItem[] = [
     title: '数据表格',
     subtitle: 'rune-kit · 对齐、选中与键盘导航',
     tag: '组件',
-    image: '/media/kit-table.webp',
+    image: media('kit-table.webp'),
     description: 'rune-kit 的表格组件，支持主题化、键盘操作与无障碍语义。',
   },
   {
@@ -88,7 +89,7 @@ const ITEMS: ShowcaseItem[] = [
     title: '流式会话',
     subtitle: '工具调用、思考状态与持续追加的 Markdown',
     tag: '应用',
-    image: '/media/opencode-streaming.webp',
+    image: media('opencode-streaming.webp'),
     wide: true,
     description: '长会话中边生成边排版的流式回复，由 Rune 实时绘制。',
   },
