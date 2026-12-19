@@ -274,12 +274,10 @@ function Nav() {
             {NAV_LINKS.map((link) => (
               <a key={link.href} href={link.href} onClick={() => setMenuOpen(false)}>
                 {link.label}
-                <Icon name="arrow-right" size={16} />
               </a>
             ))}
             <a href={REPO} target="_blank" rel="noreferrer" onClick={() => setMenuOpen(false)}>
               在 GitHub 查看
-              <Icon name="arrow-up-right" size={16} />
             </a>
           </nav>
         </div>
@@ -318,7 +316,6 @@ function Hero() {
           <div className="hero-actions">
             <a className="btn btn-primary btn-large" href="#start">
               开始构建
-              <Icon name="arrow-right" size={18} />
             </a>
             <a className="btn btn-ghost btn-large" href={REPO} target="_blank" rel="noreferrer">
               <Icon name="github" size={18} />
@@ -534,7 +531,6 @@ function Capabilities() {
               </div>
               <a className="text-link" href="#lab">
                 亲手试一试
-                <Icon name="arrow-down" size={15} />
               </a>
             </article>
           </Reveal>
@@ -619,7 +615,6 @@ function Capabilities() {
               </div>
               <a className="text-link" href="#agents">
                 看看如何工作
-                <Icon name="arrow-right" size={15} />
               </a>
             </article>
           </Reveal>
@@ -642,7 +637,6 @@ function Capabilities() {
                   rel="noreferrer"
                 >
                   查看平台示例
-                  <Icon name="arrow-up-right" size={15} />
                 </a>
               </div>
               <ul className="platform-tiles">
@@ -894,11 +888,9 @@ function Showcase() {
               <div className="opencode-actions">
                 <a className="btn btn-ghost" href={COMPONENTS} target="_blank" rel="noreferrer">
                   打开在线组件画廊
-                  <Icon name="arrow-up-right" size={16} />
                 </a>
                 <a className="text-link" href={ELECTRON_GUIDE} target="_blank" rel="noreferrer">
                   从 Electron 迁移
-                  <Icon name="arrow-right" size={15} />
                 </a>
               </div>
             </div>
@@ -1189,7 +1181,7 @@ function StartTabs() {
                 <code>libxkbcommon</code> 与 <code>libwayland-client</code>。
                 <code>rune doctor</code> 会先帮你把环境检查一遍。
                 <a href={CLI_DOCS} target="_blank" rel="noreferrer">
-                  CLI 文档 <Icon name="arrow-up-right" size={13} />
+                  CLI 文档
                 </a>
               </p>
             </div>
@@ -1208,11 +1200,9 @@ function StartTabs() {
               <div className="manual-links">
                 <a className="text-link" href={HELLO} target="_blank" rel="noreferrer">
                   从 examples/hello 开始
-                  <Icon name="arrow-up-right" size={15} />
                 </a>
                 <a className="text-link" href={DOCS} target="_blank" rel="noreferrer">
                   阅读框架文档
-                  <Icon name="arrow-up-right" size={15} />
                 </a>
               </div>
             </div>
@@ -1275,7 +1265,6 @@ function StartTabs() {
               </ul>
               <a className="btn btn-ghost" href={REACT_GUIDE} target="_blank" rel="noreferrer">
                 阅读 React 迁移指南
-                <Icon name="arrow-up-right" size={16} />
               </a>
             </article>
             <article className="migrate-card">
@@ -1308,7 +1297,6 @@ function StartTabs() {
               </ul>
               <a className="btn btn-ghost" href={ELECTRON_GUIDE} target="_blank" rel="noreferrer">
                 阅读 Electron 迁移指南
-                <Icon name="arrow-up-right" size={16} />
               </a>
             </article>
           </div>
@@ -1359,7 +1347,6 @@ function Start() {
               </a>
               <a className="btn btn-ghost btn-large" href={DOCS} target="_blank" rel="noreferrer">
                 阅读框架文档
-                <Icon name="arrow-up-right" size={17} />
               </a>
               <a
                 className="btn btn-ghost btn-large"
@@ -1368,7 +1355,6 @@ function Start() {
                 rel="noreferrer"
               >
                 浏览示例
-                <Icon name="arrow-up-right" size={17} />
               </a>
             </div>
             <div className="final-note">预发布软件 · 固定 dev 提交 · MIT 许可证</div>
