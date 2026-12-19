@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Rune 中文站 — design tokens, base, navigation, hero
+   Rune — design tokens, base, navigation, hero
    ========================================================================== */
 
 :root {
@@ -372,18 +372,6 @@ code {
   font-size: 19px;
   font-weight: 630;
   letter-spacing: -0.02em;
-}
-
-.brand-pill {
-  margin-left: 2px;
-  padding: 3px 7px;
-  border-radius: 999px;
-  border: 1px solid rgba(122, 167, 255, 0.22);
-  background: rgba(122, 167, 255, 0.1);
-  color: #a9c0f5;
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  letter-spacing: 0.04em;
 }
 
 .nav-links {

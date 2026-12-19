@@ -1,6 +1,6 @@
 # rune-cn
 
-Rune 的非官方中文站点，介绍 [anomalyco/rune](https://github.com/anomalyco/rune) 的 GPU 渲染器、解析弹簧、零依赖布局、组件工具箱与智能体无头工具链。
+介绍 [anomalyco/rune](https://github.com/anomalyco/rune) 的 GPU 渲染器、解析弹簧、零依赖布局、组件工具箱与智能体无头工具链。
 
 在线访问：<https://w404.nyc.mn/rune-cn/>
 
@@ -23,4 +23,4 @@ pnpm build
 
 ## 说明
 
-站点素材（OpenCode 截图、材质效果图与演示视频）来自 Rune 仓库的 `demo/` 目录。Rune 由 Anomaly 开发，采用 MIT 许可。本仓库是独立的中文社区站点，并非官方项目。
+页面素材（OpenCode 截图、材质效果图与演示视频）来自 Rune 仓库的 `demo/` 目录。Rune 由 Anomaly 开发，采用 MIT 许可。

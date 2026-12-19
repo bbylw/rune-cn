@@ -235,15 +235,9 @@ function Nav() {
   return (
     <header className={`nav ${scrolled ? 'is-scrolled' : ''}`.trim()}>
       <div className="container nav-inner">
-        <a
-          href="#top"
-          className="brand"
-          aria-label="Rune 中文站首页"
-          onClick={() => setMenuOpen(false)}
-        >
+        <a href="#top" className="brand" aria-label="Rune 首页" onClick={() => setMenuOpen(false)}>
           <LogoRune size={30} />
           <span className="brand-name">Rune</span>
-          <span className="brand-pill">中文站</span>
         </a>
         <nav className="nav-links" aria-label="主导航">
           {NAV_LINKS.map((link) => (
@@ -1394,7 +1388,6 @@ function Footer() {
             <a href="#top" className="brand" aria-label="回到页面顶部">
               <LogoRune size={32} />
               <span className="brand-name">Rune</span>
-              <span className="brand-pill">中文站</span>
             </a>
             <p>
               用 Rust 编写的原生 GPU 渲染 UI 框架。
@@ -1458,7 +1451,7 @@ function Footer() {
 
         <div className="footer-bottom">
           <p>
-            Rune 采用 MIT 许可证。本站为非官方中文社区站点，Rune 由{' '}
+            Rune 采用 MIT 许可证，由{' '}
             <a href="https://anoma.ly" target="_blank" rel="noreferrer">
               Anomaly
             </a>{' '}
