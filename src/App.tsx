@@ -1468,7 +1468,7 @@ function BackToTop() {
       aria-label="回到顶部"
       tabIndex={visible ? 0 : -1}
     >
-      <Icon name="arrow-down" size={18} className="to-top-icon" />
+      <span className="to-top-label">顶部</span>
     </a>
   )
 }

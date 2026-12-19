@@ -2,7 +2,6 @@ import { useId } from 'react'
 
 const PATHS = {
   'arrow-up-right': <path d="M7 17 17 7M8 7h9v9" />,
-  'arrow-down': <path d="M12 5v14M6 13l6 6 6-6" />,
   copy: (
     <>
       <rect x="9" y="9" width="11" height="11" rx="2" />

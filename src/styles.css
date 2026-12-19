@@ -3613,8 +3613,10 @@ code {
   background: rgba(122, 167, 255, 0.22);
 }
 
-.to-top-icon {
-  transform: rotate(180deg);
+.to-top-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
 }
 
 /* ==========================================================================
