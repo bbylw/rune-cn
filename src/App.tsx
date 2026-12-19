@@ -1389,14 +1389,6 @@ function Footer() {
 
           <div className="footer-cols">
             <div>
-              <h4>本站内容</h4>
-              <a href="#capabilities">能力全景</a>
-              <a href="#lab">弹簧实验</a>
-              <a href="#showcase">真实作品</a>
-              <a href="#toolkit">工具箱</a>
-              <a href="#agents">智能体</a>
-            </div>
-            <div>
               <h4>资源</h4>
               <a href={REPO} target="_blank" rel="noreferrer">
                 GitHub 仓库
