@@ -37,7 +37,7 @@ jobs:
       - name: Build site
         run: pnpm build
         env:
-          VITE_BASE: /rune-cn/
+          VITE_BASE: /
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5.0.1
         with:
